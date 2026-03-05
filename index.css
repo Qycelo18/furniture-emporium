@@ -1,0 +1,26 @@
+h2 {
+  color: rgb(2, 70, 2);
+  font-style: italic;
+}
+
+.price {
+  font-weight: bold;
+  font-size: larger;
+}
+
+s {
+  font-size: smaller;
+  margin: 3px;
+  color: darkred;
+}
+
+article {
+  background-color: rgb(216, 203, 186);
+  padding: 5px;
+  margin: 10px;
+}
+
+button {
+  background-color: plum;
+  border-color: plum;
+}
